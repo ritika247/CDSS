@@ -1,0 +1,6 @@
+{
+  "name": "Astronaut CDSS",
+  "description": "Context-Aware Clinical Decision Support System featuring an interactive causal reasoning graph for spaceflight health monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
